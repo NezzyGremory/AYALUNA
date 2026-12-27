@@ -24,7 +24,7 @@ function messageFor(error: unknown) {
   return "Ada kendala saat menghubungi layanan. Coba lagi.";
 }
 
-const AUTHOR = { name: "Nezzy", url: "https://github.com/NezzyGremory/ASTROVA" };
+const AUTHOR = { name: "Abdul Muhis", url: "https://github.com/NezzyGremory/ASTROVA" };
 
 function AboutView() {
   return (
@@ -44,6 +44,7 @@ function AboutView() {
         <div>
           <h2>Pembuat</h2>
           <p><strong>{AUTHOR.name}</strong>: perancang dan pengembang AYALUNA.</p>
+          <p>Mahasiswa Data Science, UIN K.H. Abdurrahman Wahid Pekalongan.</p>
           <p><a className="text-link" href={AUTHOR.url} rel="noreferrer" target="_blank">Lihat proyek di GitHub</a></p>
         </div>
       </section>
